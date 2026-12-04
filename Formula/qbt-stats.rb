@@ -3,14 +3,14 @@
 class QbtStats < Formula
   desc "Statistics dashboard for qBittorrent: history, world map, peers, hall of fame"
   homepage "https://github.com/Mrgabriel88/qbt-stats"
-  url "https://github.com/Mrgabriel88/qbt-stats/releases/download/v0.2.0/qbt-stats-0.2.0.tar.gz"
-  sha256 "2856f1fe05859841e7382615c249b0f0c1121c1d4065e876af9b6623708b179a"
+  url "https://github.com/Mrgabriel88/qbt-stats/releases/download/v0.3.0/qbt-stats-0.3.0.tar.gz"
+  sha256 "223c664d3e231e71f8ea16efaf7a9ea3f2deb7f5b892261387479e282a5a3f03"
   license "MIT"
 
   depends_on "python@3.15"
 
   def install
-    libexec.install "qbt_stats.py", "dashboard.html", "world.json", "install.py"
+    libexec.install "qbt_stats.py", "dashboard.html", "world.json", "install.py", "static"
     python = formula_opt_bin("python@3.15")/"python3.15"
     (bin/"qbt-stats").write <<~SH
       #!/bin/bash
