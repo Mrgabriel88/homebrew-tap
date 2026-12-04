@@ -3,8 +3,8 @@
 class QbtStats < Formula
   desc "Statistics dashboard for qBittorrent: history, world map, peers, hall of fame"
   homepage "https://github.com/Mrgabriel88/qbt-stats"
-  url "https://github.com/Mrgabriel88/qbt-stats/releases/download/v0.3.1/qbt-stats-0.3.1.tar.gz"
-  sha256 "e37f1fd04fafee920c7da10e686135c8c1dfa2eab4d59227c40fda50360ede8d"
+  url "https://github.com/Mrgabriel88/qbt-stats/releases/download/v0.4.0/qbt-stats-0.4.0.tar.gz"
+  sha256 "a1cf12d56ac4934bfa40f880d872141d166c3fb203f11cae8297f867b0fec13d"
   license "MIT"
 
   depends_on "python@3.15"
